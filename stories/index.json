@@ -877,6 +877,16 @@
           "start": 769.04
         }
       ]
+    },
+    {
+      "id": "elsewhere-reboot-2026-006",
+      "seriesId": "elsewhere-reboot-2026",
+      "seriesName": "Elsewhere (2026 Reboot)",
+      "number": 6,
+      "title": "The Names They Buried",
+      "narrator": "Wade – Resonant & Narrative",
+      "status": "draft",
+      "text": "text/elsewhere-reboot-2026-006.txt"
     }
   ]
 }
