@@ -838,7 +838,45 @@
       "number": 5,
       "title": "What the Dead Leave Behind",
       "narrator": "Wade – Resonant & Narrative",
-      "status": "draft"
+      "status": "ready",
+      "audio": "series/elsewhere-reboot-2026/episodes/episode-005/audio/elsewhere-e05-wade-522c961b61af2095.mp3",
+      "images": [
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/borrowed-jacket-at-blue-dawn-8b8f1c8264b5bb9b.png",
+          "caption": "Blue dawn",
+          "start": 0
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/guarded-glances-by-the-fallen-trunk-971c5947f43d0973.png",
+          "caption": "By the fallen trunk",
+          "start": 133.74
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/sheltering-behind-the-mossy-boulder-51b9b1f8e613a898.png",
+          "caption": "Behind the mossy boulder",
+          "start": 223.34
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/stolen-toast-in-the-sunlit-kitchen-5a8cc66dcd78bbf2.png",
+          "caption": "A kitchen memory",
+          "start": 434.94
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/dusk-conversation-under-rocky-overhang-b110ea31f27443cc.png",
+          "caption": "Under the rocky overhang",
+          "start": 550.02
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/laughing-under-a-mossy-granite-overhang-044cb79b00e91fbb.png",
+          "caption": "A moment of laughter",
+          "start": 632.48
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-005/illustrations/midnight-shelter-under-a-distant-helicopter-9e36382f987fb8e5.png",
+          "caption": "Midnight shelter",
+          "start": 769.04
+        }
+      ]
     }
   ]
 }
