@@ -885,8 +885,9 @@
       "number": 6,
       "title": "The Names They Buried",
       "narrator": "Wade – Resonant & Narrative",
-      "status": "draft",
-      "text": "text/elsewhere-reboot-2026-006.txt"
+      "status": "ready",
+      "text": "text/elsewhere-reboot-2026-006.txt",
+      "audio": "series/elsewhere-reboot-2026/episodes/episode-006/audio/elsewhere-e06-wade-a058ea0850bac6ea.mp3"
     }
   ]
 }
