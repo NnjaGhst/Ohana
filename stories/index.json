@@ -830,6 +830,15 @@
           "start": 1708.08
         }
       ]
+    },
+    {
+      "id": "elsewhere-reboot-2026-005",
+      "seriesId": "elsewhere-reboot-2026",
+      "seriesName": "Elsewhere (2026 Reboot)",
+      "number": 5,
+      "title": "What the Dead Leave Behind",
+      "narrator": "Wade – Resonant & Narrative",
+      "status": "draft"
     }
   ]
 }
