@@ -887,7 +887,29 @@
       "narrator": "Wade – Resonant & Narrative",
       "status": "ready",
       "text": "text/elsewhere-reboot-2026-006.txt",
-      "audio": "series/elsewhere-reboot-2026/episodes/episode-006/audio/elsewhere-e06-wade-a058ea0850bac6ea.mp3"
+      "audio": "series/elsewhere-reboot-2026/episodes/episode-006/audio/elsewhere-e06-wade-a058ea0850bac6ea.mp3",
+      "images": [
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-006/illustrations/a-detailed-cinematic-photorealistic-scene-a-moo-7ee800ca76a01b27.png",
+          "caption": "Before daylight"
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-006/illustrations/a-cinematic-photographic-outdoor-scene-in-a-moody-2ad5a42fa32ba522.png",
+          "caption": "The blue window"
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-006/illustrations/a-cinematic-photorealistic-high-detail-scene-of-b5042d7ac8a09300.png",
+          "caption": "Tea with Mara"
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-006/illustrations/cinematic-photorealistic-scene-a-moody-detailed-6d2ca6ddb9cbb0f9.png",
+          "caption": "The station archive"
+        },
+        {
+          "path": "series/elsewhere-reboot-2026/episodes/episode-006/illustrations/a-realistic-cinematic-gritty-rain-wet-scene-in-977ca545042e2667.png",
+          "caption": "The old platform"
+        }
+      ]
     }
   ]
 }
